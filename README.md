@@ -7,8 +7,9 @@
   <img src="assets/crownnns.png" width="24">
 </h2>
 
-<p align="center">
-  <i>A collection of Cookies deemed worthy of my admiration.</i>
+<h2 align="center">
+  A collection of Cookies deemed worthy of my admiration.
+</h2>
 </p>
 <div align="center">
 

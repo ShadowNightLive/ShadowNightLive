@@ -20,7 +20,7 @@
 
   <p>
     <img src="./assets/crownnns.png" width="50" height="50">
-    <a href="https://github.com/EXAMPLE">EXAMPLE</a>
+    <a href="https://github.com/FAILUREFORLIFE">FAILUREFORLIFE</a>
   </p>
 
   <p>

@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/SNLGIFS%20(1).gif" width="45%" />
+  <img src="assets/SNLGIFS%20(2).gif" width="1000" />
 

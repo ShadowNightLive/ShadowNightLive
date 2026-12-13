@@ -2,9 +2,9 @@
   <img src="assets/SNLdiagloues.png" alt="SNL Diagram" width="700">
 </p>
 <h2 align="center">
-  <img src="assets/crownnns.png" width="24">
+  <img src="assets/crownnns.png" width="50">
   THE CROWN'S CHOSEN
-  <img src="assets/crownnns.png" width="24">
+  <img src="assets/crownnns.png" width="50">
 </h2>
 
 <h2 align="center">
@@ -14,17 +14,17 @@
 <div align="center">
 
   <p>
-    <img src="./assets/crownnns.png" width="14" height="14">
+    <img src="./assets/crownnns.png" width="50" height="50">
     <a href="https://github.com/EXAMPLE">EXAMPLE</a>
   </p>
 
   <p>
-    <img src="./assets/crownnns.png" width="14" height="14">
+    <img src="./assets/crownnns.png" width="50" height="50">
     <a href="https://github.com/EXAMPLE">EXAMPLE</a>
   </p>
 
   <p>
-    <img src="./assets/crownnns.png" width="14" height="14">
+    <img src="./assets/crownnns.png" width="50" height="50">
     <a href="https://github.com/EXAMPLE">EXAMPLE</a>
   </p>
 

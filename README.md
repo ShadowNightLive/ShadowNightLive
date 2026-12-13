@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/PositionSMCSNL1.png" alt="Profile Banner" width="100%" />
-</p>
+  <img src="assets/SNLGIFS%20(1).gif" width="45%" />
+

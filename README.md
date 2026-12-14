@@ -8,7 +8,7 @@
 </h2>
 
 <h2 align="center">
-  A collection of Cookies deemed worthy of my admiration.
+  A collection of Cookies deemed worthy of my admiration. AKA, THE V.I.P of the Show!
 </h2>
 </p>
 <div align="center">
@@ -26,6 +26,11 @@
   <p>
     <img src="./assets/crownnns.png" width="50" height="50">
     <a href="https://github.com/canariboo">canariboo</a>
+  </p>
+
+    <p>
+    <img src="./assets/crownnns.png" width="50" height="50">
+    <a href="https://github.com/Sugarybliss">Sugarybliss</a>
   </p>
 
   AND MORE TO COME!!! Keep requesting, yes.

@@ -33,6 +33,11 @@
     <a href="https://github.com/Sugarybliss">Sugarybliss</a>
   </p>
 
+    <p>
+    <img src="./assets/crownnns.png" width="50" height="50">
+    <a href="https://github.com/PinkestClownn">PinkestClownn</a>
+  </p>
+
   AND MORE TO COME!!! Keep requesting, yes.
 
 </div>
